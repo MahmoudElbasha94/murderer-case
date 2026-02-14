@@ -1,0 +1,4 @@
+Notes:
+- No forced entry
+- Alarm did not trigger
+- Missing recording window exists

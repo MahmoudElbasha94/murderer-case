@@ -1,0 +1,5 @@
+CASE: The Jarvis Incident
+Victim: Hala
+Claim: Nail was at the office.
+Anomaly: 9 minutes missing (11:57 - 12:06).
+Goal: Reconstruct the timeline and identify responsibility.
